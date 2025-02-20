@@ -6,7 +6,7 @@ Se ejecuta de la siguiente forma:
 ```bash
 bash Linux-Su-Force.sh mario /usr/share/wordlists/rockyou.txt
 ```
-![image](https://github.com/Maalfer/Sudo_BruteForce/assets/96432001/8fb151eb-4e87-4521-9dc2-db8ba9a5e41a)
+![image](howitworks.gif)
 
 En caso de encontrarse la contraseña dentro del diccionario, se limpiará la pantalla y se mostrará dicha contraseña:
 
